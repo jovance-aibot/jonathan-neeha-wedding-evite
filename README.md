@@ -30,7 +30,7 @@ Vite `base` is `/jonathan-neeha-wedding-evite/` so the script and stylesheet res
 
 Confirmed facts and wording live in [`src/config/event.ts`](src/config/event.ts).
 
-The ceremony start and the countdown target are the same instant: `2026-12-28T15:30:00+05:30` in `Asia/Kolkata`. After that instant the page says the ceremony time has passed. Less than a second before it, the page says less than a second remains. The page does not offer a calendar file.
+The ceremony start and the countdown target are the same instant: `2026-12-28T15:15:00+05:30` in `Asia/Kolkata`. After that instant the page says the ceremony time has passed. Less than a second before it, the page says less than a second remains. The page does not offer a calendar file.
 
 Opening the envelope starts the supplied recording. **Play music** and **Turn music off** stay in the floating control. The recording is part of this invitation only; the page does not offer it as its own download. The file note is in [MUSIC.md](MUSIC.md).
 
@@ -38,7 +38,7 @@ Opening the envelope starts the supplied recording. **Play music** and **Turn mu
 
 - Jonathan Ve Vance and Neeha Shaitus
 - Monday, 28 December 2026
-- Ceremony, 3:30 - 4:30 PM, Philips Pavilion, Ramamangalam, Ernakulam, in the AC hall
+- Ceremony, 3:15 - 4:45 PM, Philips Pavilion, Ramamangalam, Ernakulam, in the AC hall
 - Reception in the outdoor space at Philips Pavilion, 6:30 - 9:30 PM
 - Directions open the supplied Google Maps link for that venue
 

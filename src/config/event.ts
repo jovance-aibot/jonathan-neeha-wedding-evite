@@ -70,8 +70,8 @@ export type EventConfig = {
   }
 }
 
-const ceremonyStartIso = '2026-12-28T15:30:00+05:30'
-const ceremonyEndIso = '2026-12-28T16:30:00+05:30'
+const ceremonyStartIso = '2026-12-28T15:15:00+05:30'
+const ceremonyEndIso = '2026-12-28T16:45:00+05:30'
 const receptionStartIso = '2026-12-28T18:30:00+05:30'
 const receptionEndIso = '2026-12-28T21:30:00+05:30'
 
@@ -93,7 +93,7 @@ export const eventConfig = {
     room: 'Indoor AC hall',
     startIso: ceremonyStartIso,
     endIso: ceremonyEndIso,
-    timeDisplay: '3:30 - 4:30 PM',
+    timeDisplay: '3:15 - 4:45 PM',
     placeDisplay: 'Philips Pavilion, Ramamangalam, Ernakulam',
     note: 'In the AC hall.',
   },

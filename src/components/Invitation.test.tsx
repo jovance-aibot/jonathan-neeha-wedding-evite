@@ -3,7 +3,7 @@ import { describe, expect, it, vi } from 'vitest'
 import { eventConfig } from '../config/event.ts'
 import { Invitation } from './Invitation.tsx'
 
-const target = new Date('2026-12-28T15:30:00+05:30')
+const target = new Date('2026-12-28T15:15:00+05:30')
 
 describe('invitation details', () => {
   it('shows an expired ceremony instead of a zero clock', () => {
@@ -43,7 +43,7 @@ describe('invitation details', () => {
     expect(createUrl).not.toHaveBeenCalled()
     expect(document.querySelectorAll('.when')[0]?.textContent).toBe(eventConfig.ceremony.timeDisplay)
     expect(document.querySelectorAll('.when')[1]?.textContent).toBe(eventConfig.reception.timeDisplay)
-    expect(document.querySelector('.when .numeral')?.textContent).toBe('3:30')
+    expect(document.querySelector('.when .numeral')?.textContent).toBe('3:15')
     expect(screen.getByRole('link', { name: eventConfig.map.directionsLabel })).toHaveAttribute(
       'href',
       eventConfig.map.directionsUrl,
