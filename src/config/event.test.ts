@@ -22,16 +22,16 @@ describe('confirmed event facts', () => {
   })
 
   it('keeps the ceremony clock and the countdown on the same instant', () => {
-    expect(eventConfig.ceremony.startIso).toBe('2026-12-28T15:30:00+05:30')
-    expect(eventConfig.ceremony.endIso).toBe('2026-12-28T16:30:00+05:30')
+    expect(eventConfig.ceremony.startIso).toBe('2026-12-28T15:15:00+05:30')
+    expect(eventConfig.ceremony.endIso).toBe('2026-12-28T16:45:00+05:30')
     expect(eventConfig.countdown.targetIso).toBe(eventConfig.ceremony.startIso)
     expect(eventConfig.ceremony.venueName).toBe('Philips Pavilion')
     expect(eventConfig.ceremony.locality).toBe('Ramamangalam, Ernakulam')
-    expect(eventConfig.ceremony.timeDisplay).toBe('3:30 - 4:30 PM')
+    expect(eventConfig.ceremony.timeDisplay).toBe('3:15 - 4:45 PM')
     expect(eventConfig.ceremony.room).toBe('Indoor AC hall')
     const start = new Date(eventConfig.ceremony.startIso)
     const end = new Date(eventConfig.ceremony.endIso)
-    expect(end.getTime() - start.getTime()).toBe(60 * 60 * 1000)
+    expect(end.getTime() - start.getTime()).toBe(90 * 60 * 1000)
   })
 
   it('places the ceremony and the reception at Philips Pavilion', () => {

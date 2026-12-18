@@ -2,7 +2,7 @@
 import { describe, expect, it } from 'vitest'
 import { getCountdown, unitWord } from './countdown.ts'
 
-const targetIso = '2026-12-28T15:30:00+05:30'
+const targetIso = '2026-12-28T15:15:00+05:30'
 
 describe('getCountdown', () => {
   it('counts a known span in Asia/Kolkata', () => {
@@ -10,9 +10,9 @@ describe('getCountdown', () => {
       status: 'remaining',
       days: 51,
       hours: 15,
-      minutes: 30,
+      minutes: 15,
       seconds: 0,
-      totalSeconds: 51 * 86400 + 15 * 3600 + 30 * 60,
+      totalSeconds: 51 * 86400 + 15 * 3600 + 15 * 60,
     })
   })
 
@@ -26,12 +26,12 @@ describe('getCountdown', () => {
       totalSeconds: 0,
     }
     expect(getCountdown(new Date(targetIso), targetIso)).toEqual(expired)
-    expect(getCountdown(new Date('2026-12-28T10:00:00Z'), targetIso)).toEqual(expired)
+    expect(getCountdown(new Date('2026-12-28T09:45:00Z'), targetIso)).toEqual(expired)
     expect(getCountdown(new Date(new Date(targetIso).getTime() + 1), targetIso)).toEqual(expired)
   })
 
   it('keeps the final second and the final partial second distinct from expired', () => {
-    expect(getCountdown(new Date('2026-12-28T09:59:59Z'), targetIso)).toMatchObject({
+    expect(getCountdown(new Date('2026-12-28T09:44:59Z'), targetIso)).toMatchObject({
       status: 'remaining',
       days: 0,
       hours: 0,
